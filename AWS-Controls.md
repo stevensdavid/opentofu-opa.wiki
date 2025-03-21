@@ -541,3 +541,17 @@ Set `enabled_cloudwatch_logs_exports` to a set containing all log types for your
 ### References
 
 [Control Tower CT.RDS.PR.25](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-25-description)
+
+## aws.controls.rds.25
+
+### Explanation
+
+Require an Amazon Relational Database Service DB Proxy to require Transport Layer Security (TLS) connections
+
+### Remediation
+
+Set `require_tls = true`
+
+### References
+
+[Control Tower CT.RDS.PR.26](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-26-description)
