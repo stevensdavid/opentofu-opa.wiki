@@ -378,3 +378,22 @@ Set `deletion_protection = true`.
 ### References
 
 [Control Tower CT.RDS.PR.13](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-13-description)
+
+## aws.controls.rds.14
+
+### Explanation
+
+Require an Amazon RDS database instance to export logs to Amazon CloudWatch Logs by means of the EnableCloudwatchLogsExports property
+
+### Remediation
+
+Set `enabled_cloudwatch_logs_exports` to a set containing all log types for your database engine.
+
+- MySQL / MariaDB: `enabled_cloudwatch_logs_exports = ["audit", "error", "general", "slowquery"]`
+- PostgreSQL: `enabled_cloudwatch_logs_exports = ["postgresql", "upgrade"]`
+- SQL Server: `enabled_cloudwatch_logs_exports = ["agent", "error"]`
+- Oracle: `enabled_cloudwatch_logs_exports = ["alert", "audit", "listener", "oemagent", "trace"]`
+
+### References
+
+[Control Tower CT.RDS.PR.14](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-14-description)
