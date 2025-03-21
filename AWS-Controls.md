@@ -411,3 +411,17 @@ Set `storage_encrypted = true`.
 ### References
 
 [Control Tower CT.RDS.PR.16](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-16-description)
+
+## aws.controls.rds.16
+
+### Explanation
+
+Require an Amazon RDS event notification subscription to have critical database instance events configured.
+
+### Remediation
+
+Set `enabled = true` and add `"maintenance"`, `"failure"`, and `"configuration change"` to `event_categories.
+
+### References
+
+[Control Tower CT.RDS.PR.17](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-17-description)
