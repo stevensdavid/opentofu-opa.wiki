@@ -555,3 +555,33 @@ Set `require_tls = true`
 ### References
 
 [Control Tower CT.RDS.PR.26](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-26-description)
+
+## aws.controls.rds.26
+
+### Explanation
+
+Require an Amazon Relational Database Service DB cluster parameter group to require Transport Layer Security (TLS) connections for supported engine types
+
+### Remediation
+
+For Aurora MySQL or MySQL, add
+
+```terraform
+parameter {
+  name  = "require_secure_transport"
+  value = "ON"
+}
+```
+
+For Aurora PostgreSQL or PostgreSQL, add
+
+```terraform
+parameter {
+  name  = "rds.force_ssl"
+  value = true
+}
+```
+
+### References
+
+[Control Tower CT.RDS.PR.26](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-27-description)
