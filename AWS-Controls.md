@@ -509,3 +509,17 @@ Set `publicly_accessible = false`.
 ### References
 
 [Control Tower CT.RDS.PR.23](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-23-description)
+
+## aws.controls.rds.23
+
+### Explanation
+
+Require an Amazon RDS database instance to have encryption at rest configured
+
+### Remediation
+
+Set `storage_encrypted = true`.
+
+### References
+
+[Control Tower CT.RDS.PR.24](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-24-description)
