@@ -12,7 +12,7 @@ Set `platform_version` to `LATEST`
 
 ### References
 
-(Control Tower CT.ECS.PR.1)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-1-description], (FSBP ECS.10)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-10]
+[Control Tower CT.ECS.PR.1](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-1-description), [FSBP ECS.10](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-10)
 
 ## aws.controls.ecs.2
 
@@ -33,7 +33,7 @@ setting {
 
 ### References
 
-(Control Tower CT.ECS.PR.2)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-2-description], (FSBP ECS.12)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-12]
+[Control Tower CT.ECS.PR.2](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-2-description), [FSBP ECS.12](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-12)
 
 ## aws.controls.ecs.3
 
@@ -47,7 +47,7 @@ Set `user` to a non-root user for all containers in `container_definitions`.
 
 ### References
 
-(Control Tower CT.ECS.PR.3)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-3-description]
+[Control Tower CT.ECS.PR.3](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-3-description)
 
 ## aws.controls.ecs.4
 
@@ -61,7 +61,7 @@ Set `network_mode = "awsvpc"`
 
 ### References
 
-(Control Tower CT.ECS.PR.4)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-4-description]
+[Control Tower CT.ECS.PR.4](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-4-description)
 
 ## aws.controls.ecs.5
 
@@ -75,7 +75,7 @@ Set `logConfiguration` for each container in `container_definitions`.
 
 ### References
 
-(Control Tower CT.ECS.PR.5)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-5-description], (FSBP ECS.9)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-9]
+[Control Tower CT.ECS.PR.5](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-5-description), [FSBP ECS.9](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-9)
 
 ## aws.controls.ecs.6
 
@@ -89,7 +89,7 @@ Set `readonlyRootFilesystem = "true"` for each container in `container_definitio
 
 ### References
 
-(Control Tower CT.ECS.PR.6)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-6-description], (FSBP ECS.5)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-5]
+[Control Tower CT.ECS.PR.6](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-6-description), [FSBP ECS.5](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-5)
 
 ## aws.controls.ecs.7
 
@@ -103,7 +103,7 @@ Set `memory` for each container in `container_definitions`.
 
 ### References
 
-(Control Tower CT.ECS.PR.7)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-7-description]
+[Control Tower CT.ECS.PR.7](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-7-description)
 
 ## aws.controls.ecs.8
 
@@ -117,7 +117,7 @@ Set `privileged = false` and `user` to a non-root user for each container in `co
 
 ### References
 
-(Control Tower CT.ECS.PR.8)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-8-description], (FSBP ECS.1)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-1]
+[Control Tower CT.ECS.PR.8](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-8-description), [FSBP ECS.1](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-1)
 
 ## aws.controls.ecs.9
 
@@ -131,7 +131,7 @@ Set `assign_public_ip = false`.
 
 ### References
 
-(Control Tower CT.ECS.PR.9)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-9-description], (FSBP ECS.2)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-2]
+[Control Tower CT.ECS.PR.9](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-9-description), [FSBP ECS.2](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-2)
 
 ## aws.controls.ecs.10
 
@@ -145,7 +145,7 @@ Set `pid_mode` to something other than `host`.
 
 ### References
 
-(Control Tower CT.ECS.PR.10)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-10-description], (FSBP ECS.3)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-3]
+[Control Tower CT.ECS.PR.10](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-10-description), [FSBP ECS.3](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-3)
 
 ## aws.controls.ecs.11
 
@@ -159,7 +159,7 @@ Set `privileged = false` for each container in `container_definitions`.
 
 ### References
 
-(Control Tower CT.ECS.PR.11)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-11-description], (FSBP ECS.4)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-4]
+[Control Tower CT.ECS.PR.11](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-11-description), [FSBP ECS.4](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-4)
 
 ## aws.controls.ecs.12
 
@@ -173,9 +173,9 @@ Remove the offending environment variables. Prefer using IAM roles if possible. 
 
 ### References
 
-(Control Tower CT.ECS.PR.12)[https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-12-description], (FSBP ECS.8)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-8]
+[Control Tower CT.ECS.PR.12](https://docs.aws.amazon.com/controltower/latest/controlreference/ecs-rules.html#ct-ecs-pr-12-description), [FSBP ECS.8](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-8)
 
-(Passing secrets safely to an ECS container)[https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data.html]
+[Passing secrets safely to an ECS container](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data.html)
 
 ## aws.controls.ecs.12
 
@@ -189,4 +189,4 @@ Set `assign_public_ip = false`.
 
 ### References
 
-(FSBP ECS.16)[https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-16]
+[FSBP ECS.16](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-16)
