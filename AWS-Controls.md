@@ -453,3 +453,17 @@ Set `enabled = true` and add `"configuration change"` and `"failure"` to `event_
 ### References
 
 [Control Tower CT.RDS.PR.19](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-19-description)
+
+## aws.controls.rds.19
+
+### Explanation
+
+Require an Amazon RDS database instance not to use a database engine default port
+
+### Remediation
+
+Set `port` to a non-default port number.
+
+### References
+
+[Control Tower CT.RDS.PR.20](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-20-description)
