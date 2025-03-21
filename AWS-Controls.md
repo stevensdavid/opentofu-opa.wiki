@@ -397,3 +397,17 @@ Set `enabled_cloudwatch_logs_exports` to a set containing all log types for your
 ### References
 
 [Control Tower CT.RDS.PR.14](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-14-description)
+
+## aws.controls.rds.15
+
+### Explanation
+
+Require an Amazon RDS database cluster to have encryption at rest configured
+
+### Remediation
+
+Set `storage_encrypted = true`.
+
+### References
+
+[Control Tower CT.RDS.PR.16](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-16-description)
