@@ -177,7 +177,7 @@ Remove the offending environment variables. Prefer using IAM roles if possible. 
 
 [Passing secrets safely to an ECS container](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/specifying-sensitive-data.html)
 
-## aws.controls.ecs.12
+## aws.controls.ecs.13
 
 ### Explanation
 
