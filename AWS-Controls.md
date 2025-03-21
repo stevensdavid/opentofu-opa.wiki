@@ -425,3 +425,17 @@ Set `enabled = true` and add `"maintenance"`, `"failure"`, and `"configuration c
 ### References
 
 [Control Tower CT.RDS.PR.17](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-17-description)
+
+## aws.controls.rds.17
+
+### Explanation
+
+Require an Amazon RDS event notification subscription to have critical database parameter group events configured
+
+### Remediation
+
+Set `enabled = true` and add `"configuration change"` to `event_categories`.
+
+### References
+
+[Control Tower CT.RDS.PR.18](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-18-description)
