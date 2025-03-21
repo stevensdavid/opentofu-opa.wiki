@@ -481,3 +481,17 @@ Set `master_username` to a different value than `admin` or `postgres`.
 ### References
 
 [Control Tower CT.RDS.PR.21](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-21-description)
+
+## aws.controls.rds.21
+
+### Explanation
+
+Require an Amazon RDS DB instance to have a unique administrator username
+
+### Remediation
+
+Set `username` to a different value than `admin` or `postgres`.
+
+### References
+
+[Control Tower CT.RDS.PR.22](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-22-description)
