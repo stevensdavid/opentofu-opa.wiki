@@ -420,7 +420,7 @@ Require an Amazon RDS event notification subscription to have critical database 
 
 ### Remediation
 
-Set `enabled = true` and add `"maintenance"`, `"failure"`, and `"configuration change"` to `event_categories.
+Set `enabled = true` and add `"maintenance"`, `"failure"`, and `"configuration change"` to `event_categories`.
 
 ### References
 
