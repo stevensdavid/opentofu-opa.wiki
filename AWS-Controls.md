@@ -495,3 +495,17 @@ Set `username` to a different value than `admin` or `postgres`.
 ### References
 
 [Control Tower CT.RDS.PR.22](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-22-description)
+
+## aws.controls.rds.22
+
+### Explanation
+
+Require an Amazon RDS database instance to not be publicly accessible
+
+### Remediation
+
+Set `publicly_accessible = false`.
+
+### References
+
+[Control Tower CT.RDS.PR.23](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-23-description)
