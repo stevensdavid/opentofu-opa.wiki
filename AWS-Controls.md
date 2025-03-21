@@ -467,3 +467,17 @@ Set `port` to a non-default port number.
 ### References
 
 [Control Tower CT.RDS.PR.20](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-20-description)
+
+## aws.controls.rds.20
+
+### Explanation
+
+Require an Amazon RDS DB cluster to have a unique administrator username
+
+### Remediation
+
+Set `master_username` to a different value than `admin` or `postgres`.
+
+### References
+
+[Control Tower CT.RDS.PR.21](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-21-description)
