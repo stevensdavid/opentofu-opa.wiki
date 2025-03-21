@@ -190,3 +190,191 @@ Set `assign_public_ip = false`.
 ### References
 
 [FSBP ECS.16](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-16)
+
+# RDS
+
+## aws.controls.rds.1
+
+### Explanation
+
+Require that an Amazon RDS database instance is configured with multiple Availability Zones
+
+### Remediation
+
+Set `multi_az = true`
+
+### References
+
+[Control Tower CT.RDS.PR.1](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-1-description)
+
+## aws.controls.rds.2
+
+### Explanation
+
+Require an Amazon RDS database instance or cluster to have enhanced monitoring configured
+
+### Remediation
+
+Enable enhanced monitoring by setting `monitoring_interval` to a supported interval higher than 0 and `monitoring_role_arn` to an IAM role ARN that is configured for monitoring.
+
+### References
+
+[Control Tower CT.RDS.PR.2](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-2-description)
+
+## aws.controls.rds.3
+
+### Explanation
+
+Require an Amazon RDS cluster to have deletion protection configured
+
+### Remediation
+
+Set `deletion_protection = true`
+
+### References
+
+[Control Tower CT.RDS.PR.3](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-3-description)
+
+## aws.controls.rds.4
+
+### Explanation
+
+Require an Amazon RDS database cluster to have AWS IAM database authentication configured
+
+### Remediation
+
+Set `iam_database_authentication_enabled = true` and refactor your application to connect using IAM instead of static credentials.
+
+### References
+
+[Control Tower CT.RDS.PR.4](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-4-description)
+
+[IAM database authentication documentation](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/UsingWithRDS.IAMDBAuth.html)
+
+## aws.controls.rds.5
+
+### Explanation
+
+Require an Amazon RDS database instance to have minor version upgrades configured
+
+### Remediation
+
+Set `auto_minor_version_upgrade = true`.
+
+### References
+
+[Control Tower CT.RDS.PR.5](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-5-description)
+
+## aws.controls.rds.6
+
+### Explanation
+
+Require an Amazon RDS database cluster to have backtracking configured
+
+### Remediation
+
+Set `backtrack_window` to a positive number of seconds.
+
+### References
+
+[Control Tower CT.RDS.PR.6](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-6-description)
+
+## aws.controls.rds.7
+
+### Explanation
+
+Require Amazon RDS database instances to have IAM authentication configured
+
+### Remediation
+
+Set `iam_database_authentication_enabled = true` and refactor your application to connect using IAM instead of static credentials.
+
+### References
+
+[Control Tower CT.RDS.PR.7](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-7-description)
+
+[IAM database authentication documentation](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/UsingWithRDS.IAMDBAuth.html)
+
+## aws.controls.rds.8
+
+### Explanation
+
+Require an Amazon RDS database instance to have automatic backups configured
+
+### Remediation
+
+Set `backup_retention_period` to at least `7` days.
+
+### References
+
+[Control Tower CT.RDS.PR.8](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-8-description)
+
+## aws.controls.rds.9
+
+### Explanation
+
+Require an Amazon RDS database cluster to copy tags to snapshots
+
+### Remediation
+
+Set `copy_tags_to_snapshot = true`.
+
+### References
+
+[Control Tower CT.RDS.PR.9](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-9-description)
+
+## aws.controls.rds.10
+
+### Explanation
+
+Require an Amazon RDS database instance to copy tags to snapshots
+
+### Remediation
+
+Set `copy_tags_to_snapshot = true`.
+
+### References
+
+[Control Tower CT.RDS.PR.10](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-10-description)
+
+## aws.controls.rds.11
+
+### Explanation
+
+Require an Amazon RDS database instance to have a VPC configuration
+
+### Remediation
+
+Set `db_subnet_group_name` to the database VPC subnet group you want to place your instance in.
+
+### References
+
+[Control Tower CT.RDS.PR.11](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-11-description)
+
+## aws.controls.rds.12
+
+### Explanation
+
+Require an Amazon RDS event subscription to have critical cluster events configured
+
+### Remediation
+
+Set `enabled = true` and include `maintenance` and `failure` in your selected event categories.
+
+### References
+
+[Control Tower CT.RDS.PR.12](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-12-description)
+
+## aws.controls.rds.13
+
+### Explanation
+
+Require any Amazon RDS instance to have deletion protection configured
+
+### Remediation
+
+Set `deletion_protection = true`.
+
+### References
+
+[Control Tower CT.RDS.PR.13](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-13-description)
