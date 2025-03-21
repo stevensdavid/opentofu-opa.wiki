@@ -523,3 +523,21 @@ Set `storage_encrypted = true`.
 ### References
 
 [Control Tower CT.RDS.PR.24](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-24-description)
+
+## aws.controls.rds.24
+
+### Explanation
+
+Require an Amazon RDS database cluster to export logs to Amazon CloudWatch Logs by means of the EnableCloudwatchLogsExports property
+
+### Remediation
+
+Set `enabled_cloudwatch_logs_exports` to a set containing all log types for your database engine.
+
+- MySQL / Aurora MySQL: `enabled_cloudwatch_logs_exports = ["audit", "error", "general", "slowquery"]`
+- PostgreSQL: `enabled_cloudwatch_logs_exports = ["postgresql", "upgrade"]`
+- Aurora PostgreSQL: `enabled_cloudwatch_logs_exports = ["postgresql"]`
+
+### References
+
+[Control Tower CT.RDS.PR.25](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-25-description)
