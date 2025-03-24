@@ -209,6 +209,20 @@ If your Lambda is a function URL, set `function_url_auth_type = "AWS_IAM"`.
 
 [Control Tower CT.LAMBDA.PR.2](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-2-description)
 
+## aws.controls.lambda.2
+
+### Explanation
+
+Require an AWS Lambda function to be in a customer-managed Amazon Virtual Private Cloud (VPC)
+
+### Remediation
+
+Configure `vpc_config`, providing lists of `subnet_ids` and `security_group_ids`.
+
+### References
+
+[Control Tower CT.LAMBDA.PR.3](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-3-description)
+
 # RDS
 
 ## aws.controls.rds.1
