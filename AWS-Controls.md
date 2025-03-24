@@ -584,9 +584,9 @@ parameter {
 
 ### References
 
-[Control Tower CT.RDS.PR.26](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-27-description)
+[Control Tower CT.RDS.PR.27](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-27-description)
 
-## aws.controls.rds.26
+## aws.controls.rds.27
 
 ### Explanation
 
@@ -614,4 +614,18 @@ parameter {
 
 ### References
 
-[Control Tower CT.RDS.PR.27](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-28-description)
+[Control Tower CT.RDS.PR.28](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-28-description)
+
+## aws.controls.rds.28
+
+### Explanation
+
+Require that an Amazon RDS database instance has encryption at rest configured to use a KMS key that you specify for supported engine types
+
+### Remediation
+
+Set `kms_key_id` to the ARN or alias of an AWS KMS key that is configured to allow RDS usage.
+
+### References
+
+[Control Tower CT.RDS.PR.30](https://docs.aws.amazon.com/controltower/latest/controlreference/rds-rules.html#ct-rds-pr-30-description)
