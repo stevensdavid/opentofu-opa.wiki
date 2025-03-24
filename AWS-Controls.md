@@ -191,6 +191,24 @@ Set `assign_public_ip = false`.
 
 [FSBP ECS.16](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-16)
 
+# Lambda
+
+## aws.controls.lambda.1
+
+### Explanation
+
+Require AWS Lambda function policies to prohibit public access.
+
+### Remediation
+
+If your action is `lambda:InvokeFunction`, restrict access to the Lambda through either setting `Principal` to a specific IAM identity or AWS account instead of a service or wildcard principal or through setting `source_account`, `source_arn`, or `principal_org_id`.
+
+If your Lambda is a function URL, set `function_url_auth_type = "AWS_IAM"`.
+
+### References
+
+[Control Tower CT.LAMBDA.PR.2](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-2-description)
+
 # RDS
 
 ## aws.controls.rds.1
