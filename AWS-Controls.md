@@ -223,6 +223,20 @@ Configure `vpc_config`, providing lists of `subnet_ids` and `security_group_ids`
 
 [Control Tower CT.LAMBDA.PR.3](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-3-description)
 
+## aws.controls.lambda.3
+
+### Explanation
+
+Require an AWS Lambda layer permission to grant access to an AWS organization or specific AWS account
+
+### Remediation
+
+Restrict access to the Lambda layer by either setting `principal` to a different value than `*` or by setting `organization_id`.
+
+### References
+
+[Control Tower CT.LAMBDA.PR.4](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-4-description)
+
 # RDS
 
 ## aws.controls.rds.1
