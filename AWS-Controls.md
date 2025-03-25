@@ -252,6 +252,20 @@ Set `authorization_type = "AWS_IAM"`
 [Control Tower CT.LAMBDA.PR.5](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-5-description)
 [AWS documentation for `AWS_IAM` authorization type](https://docs.aws.amazon.com/lambda/latest/dg/urls-auth.html#urls-auth-iam)
 
+## aws.controls.lambda.5
+
+### Explanation
+
+Require an AWS Lambda function URL CORS policy to restrict access to specific origins
+
+### Remediation
+
+Ensure that `cors.allow_origins` has been specified and that none of the origins are wildcard origins (`*`, `http://*`, `https://*`).
+
+### References
+
+[Control Tower CT.LAMBDA.PR.6](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-6-description)
+
 # RDS
 
 ## aws.controls.rds.1
