@@ -237,6 +237,21 @@ Restrict access to the Lambda layer by either setting `principal` to a different
 
 [Control Tower CT.LAMBDA.PR.4](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-4-description)
 
+## aws.controls.lambda.4
+
+### Explanation
+
+Require an AWS Lambda function URL to use AWS IAM-based authentication
+
+### Remediation
+
+Set `authorization_type = "AWS_IAM"`
+
+### References
+
+[Control Tower CT.LAMBDA.PR.5](https://docs.aws.amazon.com/controltower/latest/controlreference/lambda-rules.html#ct-lambda-pr-5-description)
+[AWS documentation for `AWS_IAM` authorization type](https://docs.aws.amazon.com/lambda/latest/dg/urls-auth.html#urls-auth-iam)
+
 # RDS
 
 ## aws.controls.rds.1
