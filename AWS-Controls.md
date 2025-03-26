@@ -222,6 +222,21 @@ Remove any IAM policy statements with `Effect: "Allow"` and `Action: "service:*"
 ### References
 
 [Control Tower CT.IAM.PR.3](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-3-description)
+[Control Tower CT.IAM.PR.5](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-3-description)
+
+## aws.controls.iam.3
+
+### Explanation
+
+Require that an AWS Identity and Access Management(IAM) user does not have an inline or managed policy attached
+
+### Remediation
+
+Remove any policy attachments to users and inherit permissions from IAM groups or roles instead.
+
+### References
+
+[Control Tower CT.IAM.PR.4](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-4-description)
 
 # Lambda
 
