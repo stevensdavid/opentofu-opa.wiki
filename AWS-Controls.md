@@ -209,6 +209,20 @@ Remove all IAM policy statements that allow `Action: "*"` with `Resource: "*"`. 
 
 [Control Tower CT.IAM.PR.2](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-2-description)
 
+## aws.controls.iam.2
+
+### Explanation
+
+Require that AWS Identity and Access Management (IAM) customer-managed policies do not have wildcard service actions
+
+### Remediation
+
+Remove any IAM policy statements with `Effect: "Allow"` and `Action: "service:*"` or `NotAction`.
+
+### References
+
+[Control Tower CT.IAM.PR.3](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-3-description)
+
 # Lambda
 
 ## aws.controls.lambda.1
