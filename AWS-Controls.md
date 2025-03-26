@@ -191,6 +191,24 @@ Set `assign_public_ip = false`.
 
 [FSBP ECS.16](https://docs.aws.amazon.com/securityhub/latest/userguide/ecs-controls.html#ecs-16)
 
+# IAM
+
+## aws.controls.iam.1
+
+### Explanation
+
+Require that an AWS Identity and Access Management (IAM) inline policy does not have a statement that includes "\*" in the Action and Resource elements
+
+### Remediation
+
+Remove all IAM policy statements that allow `Action: "*"` with `Resource: "*"`. These should be made more specific.
+
+### References
+
+[Control Tower CT.IAM.PR.1](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-1-description)
+
+[Control Tower CT.IAM.PR.2](https://docs.aws.amazon.com/controltower/latest/controlreference/iam-rules.html#ct-iam-pr-2-description)
+
 # Lambda
 
 ## aws.controls.lambda.1
